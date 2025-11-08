@@ -97,8 +97,8 @@
 ## 📎 Полезные ссылки
 
 - **Yandex Cloud** – https://cloud.yandex.ru/services/yandexgpt
-- **GigaChat API** – https://developers.sber.ru/docs/ru/gigachat/api
-- **Cloud.ru LLM** – https://cloud.ru/ru/solutions/ai/llm
+- **GigaChat API** – https://developers.sber.ru/portal/products/gigachat-api
+- **Cloud.ru LLM** – https://cloud.ru/products/evolution-foundation-models
 - **vLLM** – https://github.com/vllm-project/vllm
 - **pgvector** – https://github.com/pgvector/pgvector
 - **BGE models** – https://huggingface.co/BAAI
